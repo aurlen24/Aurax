@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070705">
+<meta name="description" content="AURAX — команда, которая помогает разобраться в официальных партнёрских программах банков. Подбор предложений и сопровождение.">
+<title>AURAX — Главная</title>
+<link rel="preload" href="assets/body.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/home.webp" as="image" media="(min-width: 768px)">
+<link rel="preload" href="assets/home-mobile.webp" as="image" media="(max-width: 767px)">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css?v=3">
+<script src="app.js?v=2" defer></script>
+</head>
+<body data-page="home">
+<a href="#content" class="skip-link">Перейти к содержимому</a>
+<header class="site-header">
+  <a class="logo" href="#home" aria-label="AURAX — главная"><img src="assets/logo.png" width="195" height="29" alt="AURAX"></a>
+  <button class="mobile-menu" type="button" onclick="const collapsed=this.closest('.site-header').classList.toggle('menu-collapsed');this.setAttribute('aria-expanded',String(!collapsed));this.setAttribute('aria-label',collapsed?'Показать меню':'Скрыть меню')" aria-label="Скрыть меню" aria-expanded="true" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+  <nav id="site-navigation" aria-label="Основная навигация">
+    <a href="#home" aria-current="page">Главная</a>
+    <a href="#information">Информация</a>
+    <a href="#apply">Оставить заявку</a>
+    <a href="#about">О нас</a>
+  </nav>
+</header>
+<main id="content">
+<section id="home" class="page home-page" aria-label="Главная">
+  <picture><source media="(max-width: 767px)" srcset="assets/home-mobile.webp"><img class="home-background" src="assets/home.webp" alt="" fetchpriority="high"></picture>
+  <div class="home-shade"></div>
+  <div class="home-content">
+    <h1 class="home-title"><img src="assets/wordmark.png" width="659" height="86" alt="AURAX"></h1>
+    <p class="eyebrow">Помогаем получить деньги за реферальные счета</p>
+    <div class="hero-actions"><a class="button" href="#apply">Оставить заявку</a><a class="button button-outline" href="#information">Информация</a></div>
+    <div class="home-stats">
+      <div><strong><span class="display">2</span> года</strong><span>работы</span></div>
+      <div><strong class="display">250+</strong><span>довольных<br>клиентов</span></div>
+      <div><strong class="plain">Полное<br>сопровождение</strong></div>
+    </div>
+  </div>
+</section>
+
+<section id="information" class="page interior" aria-labelledby="info-heading" hidden>
+  <div class="split-hero info-hero">
+    <div class="hero-copy">
+      <h1 id="info-heading" class="display page-title">КАК ЭТО<br><span>РАБОТАЕТ?</span></h1>
+      <p class="eyebrow">AURAX помогает зарабатывать<br> на официальных партнёрских<br> программах банков.</p>
+    </div>
+    <figure class="scene scene-info"><img src="assets/info.webp" alt="Два героя в ночной сцене" width="1220" height="999"></figure>
+  </div>
+  <div class="information-grid">
+    <div class="offer-column">
+      <article class="age-offer">
+        <div class="age display">14+</div>
+        <div><h2>Тебе от 14 лет?</h2><p>Оформляешь бесплатную банковскую карту, выполняешь условия банка и получаешь вознаграждение.</p></div>
+      </article>
+      <article class="age-offer">
+        <div class="age display">18+</div>
+        <div><h2>Тебе уже 18?</h2><p>Доступны предложения с повышенным вознаграждением за открытие бизнес-счёта. Поможем оформить ИП на НПД и разобраться во всех условиях.</p></div>
+      </article>
+      <article class="payout"><h2>Когда поступят деньги?</h2><p class="dash">Ориентировочно через 7–10 дней после выполнения условий банка.</p></article>
+    </div>
+    <div class="details-column">
+      <article class="npd">
+        <h2>Что такое НПД?</h2>
+        <p>Это налоговый режим для самозанятых, который могут использовать и ИП.</p>
+        <ul class="dash-list">
+          <li>Оформление онлайн.</li>
+          <li>Налог всего 4–6% с доходов, подпадающих под НПД.</li>
+          <li>Нет обязательных ежегодных страховых взносов за себя.</li>
+          <li>Нет облагаемого дохода — нет налога по НПД.</li>
+        </ul>
+      </article>
+      <article class="security"><h2>Что насчёт безопасности?</h2><p class="dash">Никаких предоплат, переводов чужих денег и передачи СМС-кодов. Карты, счета и доступ к ним остаются только у тебя.</p></article>
+    </div>
+  </div>
+  <div class="page-action"><a class="button" href="#apply">Оставить заявку</a><p>Поможем на каждом этапе.</p></div>
+</section>
+
+<section id="about" class="page interior" aria-labelledby="about-heading" hidden>
+  <div class="split-hero about-hero">
+    <div class="hero-copy">
+      <h1 id="about-heading" class="display page-title">КТО МЫ<br><span>ТАКИЕ?</span></h1>
+      <p class="eyebrow">AURAX — команда, которая помогает<br> зарабатывать на официальных<br> партнёрских программах банков.</p>
+      <div class="about-stats">
+        <div><strong class="display">2</strong><span>года<br>на рынке</span></div>
+        <div><strong class="display accent">250</strong><span>довольных<br>клиентов</span></div>
+        <div><strong class="display">30</strong><span>специалистов<br>в команде</span></div>
+      </div>
+      <p class="about-description">Мы превращаем сложные банковские условия в понятный процесс. Подбираем предложения, помогаем с оформлением и сопровождаем тебя от первой заявки до получения денег.</p>
+    </div>
+    <figure class="scene scene-about"><img src="assets/about.webp" alt="Два героя в тёмном интерьере" width="1120" height="958"></figure>
+  </div>
+  <section class="benefits" aria-labelledby="benefits-heading">
+    <h2 id="benefits-heading">Почему AURAX?</h2>
+    <div class="benefit-grid">
+      <div><h3>Прозрачность</h3><p>Ты заранее знаешь<br> все условия.</p></div>
+      <div><h3>Поддержка</h3><p>Наша команда всегда<br> готова помочь.</p></div>
+      <div><h3>Простота</h3><p>Объясняем сложное<br> доступным языком.</p></div>
+      <div><h3>Сопровождение</h3><p>Не оставляем тебя<br> на полпути.</p></div>
+    </div>
+  </section>
+  <div class="about-closing"><p>Никаких пустых обещаний и лишних действий.</p><p>Только официальные программы, понятные условия и работа на результат.</p></div>
+</section>
+
+<section id="apply" class="page interior apply-page" aria-labelledby="apply-heading" hidden>
+  <h1 id="apply-heading" class="display form-title">АНКЕТА <span>УЧАСТНИКА</span></h1>
+  <p class="form-intro">Заполни небольшую анкету, чтобы мы смогли подобрать для тебя подходящие предложения.</p>
+  <form id="application-form" novalidate>
+    <div class="membership-card">
+      <picture><source media="(max-width: 767px)" srcset="assets/card-mobile.webp"><img class="card-art" src="assets/card.webp" width="1947" height="810" alt="Потёртая карточка участника AURAX с портретом, печатью и подписью"></picture>
+      <div class="card-fields">
+        <div class="field">
+          <label for="name"><span>01</span>Как тебя зовут?</label>
+          <input id="name" name="name" placeholder="Твоё имя" required maxlength="80" autocomplete="given-name">
+        </div>
+        <div class="field age-field">
+          <label for="age"><span>02</span>Сколько тебе лет?</label>
+          <input id="age" name="age" placeholder="Возраст" type="number" min="14" max="120" step="1" required inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="status"><span>03</span>Есть ли у тебя ИП или самозанятость?</label>
+          <select id="status" name="status" required>
+            <option value="">Выбери свой статус</option>
+            <option>Нет ИП и самозанятости</option><option>Самозанятость</option><option>ИП</option><option>ИП на НПД</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="blocks"><span>04</span>Есть ли действующие блокировки банковских карт или счетов?</label>
+          <select id="blocks" name="blocks" required>
+            <option value="">Выбери ответ</option><option>Нет</option><option>Да</option><option>Не знаю</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="referral"><span>05</span>Реферальная ссылка (при наличии)</label>
+          <input id="referral" name="referral" placeholder="Вставь ссылку" maxlength="400" inputmode="url">
+        </div>
+        <div class="field">
+          <label for="notes"><span>06</span>Дополнительная информация или вопросы</label>
+          <textarea id="notes" name="notes" placeholder="Напиши, если есть что добавить" maxlength="1200" rows="2"></textarea>
+        </div>
+      </div>
+    </div>
+    <p id="form-error" class="form-error" role="alert" hidden></p>
+    <div class="page-action form-action">
+      <button class="button" type="submit">Отправить в Telegram <span class="arrow" aria-hidden="true">→</span></button>
+      <div class="send-note"><p>Администратору <a href="https://t.me/clcmd" target="_blank" rel="noopener noreferrer">@clcmd</a></p><span>Откроется готовая анкета. Подтверди отправку в Telegram.</span></div>
+    </div>
+    <div id="telegram-result" class="telegram-result" hidden aria-live="polite">
+      <div><h2>Анкета готова к отправке</h2><p>Отправь сообщение в чате @clcmd. Если текст не подставился, скопируй его здесь.</p></div>
+      <div class="result-actions"><a id="telegram-link" class="text-button" target="_blank" rel="noopener noreferrer">Открыть чат ↗</a><button type="button" id="copy-application" class="text-button">Скопировать анкету</button></div>
+      <details><summary>Посмотреть текст анкеты</summary><textarea id="message-preview" readonly aria-label="Текст анкеты для Telegram"></textarea></details>
+      <p id="copy-status" role="status"></p>
+    </div>
+  </form>
+</section>
+</main>
+<noscript><p class="noscript">Для переключения страниц и отправки анкеты включи JavaScript. Связаться с нами можно в <a href="https://t.me/clcmd">Telegram @clcmd</a>.</p></noscript>
+</body>
+</html>
