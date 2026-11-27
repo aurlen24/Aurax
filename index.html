@@ -6,18 +6,18 @@
 <meta name="theme-color" content="#070705">
 <meta name="description" content="AURAX — команда, которая помогает разобраться в официальных партнёрских программах банков. Подбор предложений и сопровождение.">
 <title>AURAX — Главная</title>
-<link rel="preload" href="assets/body.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="assets/display.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="assets/home.webp" as="image" media="(min-width: 768px)">
-<link rel="preload" href="assets/home-mobile.webp" as="image" media="(max-width: 767px)">
-<link rel="icon" href="assets/logo.png">
+<link rel="preload" href="body.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="display.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="home.webp" as="image" media="(min-width: 768px)">
+<link rel="preload" href="home-mobile.webp" as="image" media="(max-width: 767px)">
+<link rel="icon" href="logo.png">
 <link rel="stylesheet" href="style.css?v=3">
 <script src="app.js?v=2" defer></script>
 </head>
 <body data-page="home">
 <a href="#content" class="skip-link">Перейти к содержимому</a>
 <header class="site-header">
-  <a class="logo" href="#home" aria-label="AURAX — главная"><img src="assets/logo.png" width="195" height="29" alt="AURAX"></a>
+  <a class="logo" href="#home" aria-label="AURAX — главная"><img src="logo.png" width="195" height="29" alt="AURAX"></a>
   <button class="mobile-menu" type="button" onclick="const collapsed=this.closest('.site-header').classList.toggle('menu-collapsed');this.setAttribute('aria-expanded',String(!collapsed));this.setAttribute('aria-label',collapsed?'Показать меню':'Скрыть меню')" aria-label="Скрыть меню" aria-expanded="true" aria-controls="site-navigation"><span></span><span></span><span></span></button>
   <nav id="site-navigation" aria-label="Основная навигация">
     <a href="#home" aria-current="page">Главная</a>
@@ -28,10 +28,10 @@
 </header>
 <main id="content">
 <section id="home" class="page home-page" aria-label="Главная">
-  <picture><source media="(max-width: 767px)" srcset="assets/home-mobile.webp"><img class="home-background" src="assets/home.webp" alt="" fetchpriority="high"></picture>
+  <picture><source media="(max-width: 767px)" srcset="home-mobile.webp"><img class="home-background" src="home.webp" alt="" fetchpriority="high"></picture>
   <div class="home-shade"></div>
   <div class="home-content">
-    <h1 class="home-title"><img src="assets/wordmark.png" width="659" height="86" alt="AURAX"></h1>
+    <h1 class="home-title"><img src="wordmark.png" width="659" height="86" alt="AURAX"></h1>
     <p class="eyebrow">Помогаем получить деньги за реферальные счета</p>
     <div class="hero-actions"><a class="button" href="#apply">Оставить заявку</a><a class="button button-outline" href="#information">Информация</a></div>
     <div class="home-stats">
@@ -48,7 +48,7 @@
       <h1 id="info-heading" class="display page-title">КАК ЭТО<br><span>РАБОТАЕТ?</span></h1>
       <p class="eyebrow">AURAX помогает зарабатывать<br> на официальных партнёрских<br> программах банков.</p>
     </div>
-    <figure class="scene scene-info"><img src="assets/info.webp" alt="Два героя в ночной сцене" width="1220" height="999"></figure>
+    <figure class="scene scene-info"><img src="info.webp" alt="Два героя в ночной сцене" width="1220" height="999"></figure>
   </div>
   <div class="information-grid">
     <div class="offer-column">
@@ -91,7 +91,7 @@
       </div>
       <p class="about-description">Мы превращаем сложные банковские условия в понятный процесс. Подбираем предложения, помогаем с оформлением и сопровождаем тебя от первой заявки до получения денег.</p>
     </div>
-    <figure class="scene scene-about"><img src="assets/about.webp" alt="Два героя в тёмном интерьере" width="1120" height="958"></figure>
+    <figure class="scene scene-about"><img src="about.webp" alt="Два героя в тёмном интерьере" width="1120" height="958"></figure>
   </div>
   <section class="benefits" aria-labelledby="benefits-heading">
     <h2 id="benefits-heading">Почему AURAX?</h2>
@@ -110,7 +110,7 @@
   <p class="form-intro">Заполни небольшую анкету, чтобы мы смогли подобрать для тебя подходящие предложения.</p>
   <form id="application-form" novalidate>
     <div class="membership-card">
-      <picture><source media="(max-width: 767px)" srcset="assets/card-mobile.webp"><img class="card-art" src="assets/card.webp" width="1947" height="810" alt="Потёртая карточка участника AURAX с портретом, печатью и подписью"></picture>
+      <picture><source media="(max-width: 767px)" srcset="card-mobile.webp"><img class="card-art" src="card.webp" width="1947" height="810" alt="Потёртая карточка участника AURAX с портретом, печатью и подписью"></picture>
       <div class="card-fields">
         <div class="field">
           <label for="name"><span>01</span>Как тебя зовут?</label>
